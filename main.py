@@ -1,13 +1,16 @@
 import os
 
-TEXT = (
-    "1. Off the heat, lift lid away and don't stir—stirring drags char and "
-    "smoke through clean rice. "
-    "2. Spoon pale shallow layers into a clean bowl, stopping at first golden "
-    "grains; never scrape crust. "
-    "3. Cover with damp towel 5 minutes to lift burnt smell, fluff gently, "
-    "serve warm."
+STEPS = (
+    "1. Kill the heat and vent the lid away from your face; do not stir, "
+    "or you will fold char and smoke through the clean rice.",
+    "2. Spoon the pale top off in shallow layers into a clean, dry bowl, "
+    "stopping the moment grains turn golden or smell scorched; leave "
+    "the crust untouched in the pot.",
+    "3. Cover the bowl with a damp towel for 5 minutes to pull off the "
+    "burnt smell, then fluff once with a fork and serve warm.",
 )
+
+TEXT = " ".join(STEPS)
 
 
 def main():
